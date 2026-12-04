@@ -3,6 +3,19 @@
 
 An AI-powered Retrieval-Augmented Generation (RAG) application that enables developers to query technical documentation and receive context-grounded answers with source citations.
 
+
+## Application Demo
+
+### Application Interface
+![Application Homepage](screenshots/homepage.png)
+
+### Document Processing
+![Document Processing](screenshots/processed.png)
+
+### AI-Generated Response with Source Citations
+![RAG Response](screenshots/response.png)
+
+
 ## Features
 
 - PDF and TXT document ingestion
@@ -112,3 +125,5 @@ API credentials are managed using environment variables and excluded from versio
 - Multi-document management
 - Batch document processing
 - Cloud deployment
+
+
